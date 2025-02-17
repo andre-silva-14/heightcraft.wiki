@@ -19,16 +19,16 @@ This section covers APIs, SDKs, and mapping platforms that empower developers to
   [https://leafletjs.com/](https://leafletjs.com/)  
   A lightweight, open-source JavaScript library for mobile-friendly interactive maps.
 
-- **OpenLayers**
-  [https://openlayers.org/](https://openlayers.org/)
+- **OpenLayers**  
+  [https://openlayers.org/](https://openlayers.org/)  
   An open-source library that offers a comprehensive solution for displaying dynamic maps on web pages.
 
-- **CesiumJS**
-  [https://cesium.com/cesiumjs/](https://cesium.com/cesiumjs/)
+- **CesiumJS**   
+  [https://cesium.com/cesiumjs/](https://cesium.com/cesiumjs/)  
   A JavaScript library for creating 3D globes and maps, perfect for immersive geospatial experiences.
 
-- **GeoServer**
-  [https://geoserver.org/](https://geoserver.org/)
+- **GeoServer**  
+  [https://geoserver.org/](https://geoserver.org/)  
   An open-source server for sharing geospatial data, enabling you to publish data from any major spatial data source using open standards.
 
 
